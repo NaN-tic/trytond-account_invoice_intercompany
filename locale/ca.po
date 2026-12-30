@@ -21,3 +21,11 @@ msgstr "Factura intercompanyia"
 msgctxt "view:account.invoice:"
 msgid "Create Intercompany Invoices"
 msgstr "Crear factures interempresa"
+
+msgctxt "model:ir.model.button,string:create_intercompany_button"
+msgid "Create Intercompany Invoices"
+msgstr "Crea factures entre empreses"
+
+msgctxt "model:ir.rule.group,name:rule_group_target_company"
+msgid "Target company"
+msgstr "Empresa destí"
